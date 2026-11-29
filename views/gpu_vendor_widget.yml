@@ -1,0 +1,10 @@
+type: bargraph
+widget_id: gpu-vendor-bargraph-widget
+api_url: /module/gpu/get_list/vendor
+i18n_title: gpu.vendor
+i18n_tooltip: gpu.widget_vendor_tooltip
+icon: fa-industry
+listing_link: /show/listing/gpu/gpu
+search_component: encodeURIComponent('gpu_vendor=' + e.data.label)
+margin: {left: 100}
+i18n_empty_result: gpu.nogpu

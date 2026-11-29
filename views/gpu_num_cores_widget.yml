@@ -1,0 +1,10 @@
+type: bargraph
+widget_id: gpu-num-cores-bargraph-widget
+api_url: /module/gpu/get_list/num_cores
+i18n_title: gpu.num_cores
+i18n_tooltip: gpu.widget_num_cores_tooltip
+icon: fa-microchip
+listing_link: /show/listing/gpu/gpu
+search_component: encodeURIComponent('gpu_num_cores=' + e.data.label)
+margin: {left: 70}
+i18n_empty_result: gpu.nogpu

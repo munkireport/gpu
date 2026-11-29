@@ -1,0 +1,10 @@
+row1:
+  gpu_vendor:
+  gpu_num_cores:
+row2:
+  gpu_metal_support:
+  gpu_neural_engine:
+row3:
+  gpu_hardware_raytracing:
+  gpu_neural_accelerators:
+  gpu_model:

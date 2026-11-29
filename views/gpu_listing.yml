@@ -1,0 +1,53 @@
+i18n_title: gpu.clienttab
+js_link: module/gpu/js/gpu
+not_null_column: gpu.model
+table:
+  - column: machine.computer_name
+    i18n_header: listing.computername
+    formatter: clientDetail
+    tab_link: gpu-tab
+  - column: reportdata.serial_number
+    i18n_header: serial
+  - column: gpu.model
+    i18n_header: gpu.model
+    sort: asc
+  - column: gpu.vendor
+    i18n_header: gpu.vendor
+    filter: gpu_vendor_filter
+  - column: gpu.num_cores
+    i18n_header: gpu.num_cores_short
+    formatter: formatGpuCores
+    filter: gpu_num_cores_filter
+  - column: gpu.hardware_raytracing
+    i18n_header: gpu.hardware_raytracing_short
+    formatter: formatGpuYesNo
+    filter: gpu_hardware_raytracing_filter
+  - column: gpu.neural_accelerators
+    i18n_header: gpu.neural_accelerators
+    formatter: formatGpuYesNo
+    filter: gpu_neural_accelerators_filter
+  - column: gpu.neural_engine_cores
+    i18n_header: gpu.neural_engine_cores_short
+    filter: gpu_neural_engine_filter
+  - column: gpu.max_working_set
+    i18n_header: gpu.max_working_set_short
+    formatter: formatGpuWorkingSet
+  - column: gpu.metal_version
+    i18n_header: gpu.metal_version
+    filter: gpu_metal_version_filter
+  - column: gpu.vram
+    i18n_header: gpu.vram_short
+  - column: gpu.metal_family
+    i18n_header: gpu.metal_family
+  - column: gpu.pcie_width
+    i18n_header: gpu.pcie_width
+  - column: gpu.slot_name
+    i18n_header: gpu.slot_name
+  - column: gpu.device_id
+    i18n_header: gpu.device_id
+  - column: gpu.efi_version
+    i18n_header: gpu.efi_version
+  - column: gpu.revision_id
+    i18n_header: gpu.revision_id
+  - column: gpu.rom_revision
+    i18n_header: gpu.rom_revision
