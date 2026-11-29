@@ -1,0 +1,10 @@
+type: bargraph
+widget_id: gpu-neural-engine-bargraph-widget
+api_url: /module/gpu/get_list/neural_engine_cores
+i18n_title: gpu.neural_engine_cores
+i18n_tooltip: gpu.widget_neural_engine_tooltip
+icon: fa-brain
+listing_link: /show/listing/gpu/gpu
+search_component: encodeURIComponent('gpu_neural_engine=' + e.data.label)
+margin: {left: 70}
+i18n_empty_result: gpu.nogpu

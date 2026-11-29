@@ -1,0 +1,17 @@
+type: button
+widget_id: gpu-hardware-raytracing-widget
+api_url: /module/gpu/get_button_widget/hardware_raytracing
+i18n_title: gpu.hardware_raytracing
+i18n_tooltip: gpu.widget_hardware_raytracing_tooltip
+icon: fa-sun
+listing_link: /show/listing/gpu/gpu
+i18n_empty_result: gpu.nogpu
+buttons:
+  - label: no
+    i18n_label: no
+    class: btn-danger
+    search_component: gpu_hardware_raytracing_no
+  - label: yes
+    i18n_label: yes
+    class: btn-success
+    search_component: gpu_hardware_raytracing_yes
